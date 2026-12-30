@@ -1,0 +1,87 @@
+# Table of FreeSurfer cortical parcellation anatomical statistics 
+# 
+# CreationTime 2006/10/25-01:55:37-GMT
+# generating_program mris_anatomical_stats
+# cvs_version $Id: mris_anatomical_stats.c,v 1.39 2006/08/18 18:18:45 nicks Exp $
+# mrisurf.c-cvs_version $Id: mrisurf.c,v 1.487 2006/09/13 18:43:51 fischl Exp $
+# cmdline mris_anatomical_stats -mgz -f ../stats/rh.aparc.stats -b -a ../label/rh.aparc.annot -c ../stats/aparc.annot.ctab OAS1_0015_MR1 rh 
+# sysname  Linux
+# hostname node0401
+# machine  x86_64
+# user     jpacheco
+# 
+# SUBJECTS_DIR /autofs/space/sake_019/users/oasis
+# anatomy_type surface
+# subjectname OAS1_0015_MR1
+# hemi rh
+# AnnotationFile ../label/rh.aparc.annot
+# AnnotationFileTimeStamp 2006/24/09 21:55:23
+# Measure Cortex, NumVert, Number of Vertices, 145784, unitless
+# Measure Cortex, SurfArea, Surface Area,  93763.4, mm^2
+# NTableCols 10
+# TableCol  1 ColHeader StructName
+# TableCol  1 FieldName Structure Name
+# TableCol  1 Units     NA
+# TableCol  2 ColHeader NumVert
+# TableCol  2 FieldName Number of Vertices
+# TableCol  2 Units     unitless
+# TableCol  3 ColHeader SurfArea
+# TableCol  3 FieldName Surface Area
+# TableCol  3 Units     mm^2
+# TableCol  4 ColHeader GrayVol
+# TableCol  4 FieldName Gray Matter Volume
+# TableCol  4 Units     mm
+# TableCol  5 ColHeader ThickAvg 
+# TableCol  5 FieldName Average Thickness
+# TableCol  5 Units     mm
+# TableCol  6 ColHeader ThickStd
+# TableCol  6 FieldName Thickness StdDev
+# TableCol  6 Units     mm 
+# TableCol  7 ColHeader MeanCurv
+# TableCol  7 FieldName Integrated Rectified Mean Curvature
+# TableCol  7 Units     mm^-1
+# TableCol  8 ColHeader GausCurv 
+# TableCol  8 FieldName Integrated Rectified Gaussian Curvature
+# TableCol  8 Units     mm^-2
+# TableCol  9 ColHeader  FoldInd
+# TableCol  9 FieldName  Folding Index 
+# TableCol  9 Units      unitless 
+# TableCol 10 ColHeader CurvInd
+# TableCol 10 FieldName Intrinsic Curvature Index
+# TableCol 10 Units     unitless
+# ColHeaders StructName NumVert SurfArea GrayVol ThickAvg ThickStd MeanCurv GausCurv FoldInd CurvInd
+unknown                                 15104   9248  12248  1.198 1.364     0.095     0.042  223.516  27.510
+bankssts                                 1484   1021   2100  2.176 0.463     0.097     0.017    6.657   1.062
+caudalanteriorcingulate                   717    511   1841  2.921 0.583     0.140     0.034   11.109   0.879
+caudalmiddlefrontal                      4228   2722   6921  2.343 0.565     0.113     0.027   36.760   4.503
+corpuscallosum                           1146    753    933  1.668 0.794     0.107     0.046    2.954   3.022
+cuneus                                   3080   1942   3530  1.682 0.455     0.133     0.037   39.252   4.911
+entorhinal                                654    394   1830  2.839 0.794     0.151     0.069   41.693   2.142
+fusiform                                 4916   3308   8196  2.134 0.648     0.132     0.036   64.657   7.639
+inferiorparietal                         9086   5926  15052  2.262 0.535     0.118     0.028   93.184   9.550
+inferiortemporal                         4422   2943   8894  2.430 0.744     0.145     0.041   69.242   7.802
+isthmuscingulate                         1799   1176   2829  2.239 0.808     0.132     0.039   23.110   2.557
+lateraloccipital                         6777   4192   9313  1.970 0.607     0.137     0.040   93.484  10.354
+lateralorbitofrontal                     4340   2881   7804  2.443 0.641     0.136     0.039   53.498   6.519
+lingual                                  4327   2805   5846  1.872 0.574     0.138     0.039   62.052   6.660
+medialorbitofrontal                      3058   1991   4652  2.015 0.824     0.137     0.037   56.505   4.305
+middletemporal                           4498   3063   9919  2.595 0.655     0.138     0.038   69.954   6.468
+parahippocampal                          1015    704   1491  1.838 0.715     0.096     0.020    8.262   0.578
+paracentral                              2555   1519   3289  2.007 0.689     0.089     0.020   13.454   2.094
+parsopercularis                          2353   1513   4166  2.442 0.399     0.118     0.029   27.125   2.640
+parsorbitalis                            1872   1176   3552  2.447 0.555     0.138     0.046   33.021   2.940
+parstriangularis                         2139   1458   3493  2.175 0.482     0.126     0.026   23.196   2.210
+pericalcarine                            3055   1889   2938  1.570 0.398     0.114     0.035   33.224   3.972
+postcentral                              7685   4743   9883  1.865 0.653     0.108     0.025   67.021   7.445
+posteriorcingulate                       1237    847   2204  2.283 0.570     0.139     0.035   18.859   1.708
+precentral                               8362   5181  12565  2.289 0.595     0.099     0.021   52.054   7.302
+precuneus                                5814   3856   8506  2.010 0.562     0.123     0.030   78.300   6.985
+rostralanteriorcingulate                 1047    672   2090  2.669 0.620     0.131     0.033   17.270   1.463
+rostralmiddlefrontal                     6909   4695  10926  2.112 0.511     0.132     0.033   86.161   9.600
+superiorfrontal                         11480   7381  20673  2.406 0.616     0.113     0.028  109.757  12.235
+superiorparietal                         8394   5329  11700  2.051 0.464     0.117     0.026   81.346   8.265
+superiortemporal                         6155   3943  11512  2.469 0.751     0.103     0.022   51.213   5.463
+supramarginal                            4237   2838   7323  2.364 0.513     0.119     0.027   45.172   4.248
+frontalpole                               421    275    916  2.309 0.588     0.191     0.072   12.808   1.253
+temporalpole                              676    459   2139  3.103 0.548     0.132     0.038   12.664   0.933
+transversetemporal                        742    408    899  1.970 0.442     0.112     0.026    7.887   0.750

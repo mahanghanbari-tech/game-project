@@ -1,0 +1,130 @@
+# Table of FreeSurfer cortical parcellation anatomical statistics 
+# 
+# CreationTime 2006/10/21-16:29:34-GMT
+# generating_program mris_anatomical_stats
+# cvs_version $Id: mris_anatomical_stats.c,v 1.39 2006/08/18 18:18:45 nicks Exp $
+# mrisurf.c-cvs_version $Id: mrisurf.c,v 1.487 2006/09/13 18:43:51 fischl Exp $
+# cmdline mris_anatomical_stats -mgz -f ../stats/rh.aparc.a2005s.stats -b -a ../label/rh.aparc.a2005s.annot -c ../stats/aparc.annot.a2005s.ctab OAS1_0025_MR1 rh 
+# sysname  Linux
+# hostname node0328
+# machine  x86_64
+# user     jpacheco
+# 
+# SUBJECTS_DIR /autofs/space/sake_019/users/oasis
+# anatomy_type surface
+# subjectname OAS1_0025_MR1
+# hemi rh
+# AnnotationFile ../label/rh.aparc.a2005s.annot
+# AnnotationFileTimeStamp 2006/21/09 12:29:30
+# Measure Cortex, NumVert, Number of Vertices, 108878, unitless
+# Measure Cortex, SurfArea, Surface Area,  77239.1, mm^2
+# NTableCols 10
+# TableCol  1 ColHeader StructName
+# TableCol  1 FieldName Structure Name
+# TableCol  1 Units     NA
+# TableCol  2 ColHeader NumVert
+# TableCol  2 FieldName Number of Vertices
+# TableCol  2 Units     unitless
+# TableCol  3 ColHeader SurfArea
+# TableCol  3 FieldName Surface Area
+# TableCol  3 Units     mm^2
+# TableCol  4 ColHeader GrayVol
+# TableCol  4 FieldName Gray Matter Volume
+# TableCol  4 Units     mm
+# TableCol  5 ColHeader ThickAvg 
+# TableCol  5 FieldName Average Thickness
+# TableCol  5 Units     mm
+# TableCol  6 ColHeader ThickStd
+# TableCol  6 FieldName Thickness StdDev
+# TableCol  6 Units     mm 
+# TableCol  7 ColHeader MeanCurv
+# TableCol  7 FieldName Integrated Rectified Mean Curvature
+# TableCol  7 Units     mm^-1
+# TableCol  8 ColHeader GausCurv 
+# TableCol  8 FieldName Integrated Rectified Gaussian Curvature
+# TableCol  8 Units     mm^-2
+# TableCol  9 ColHeader  FoldInd
+# TableCol  9 FieldName  Folding Index 
+# TableCol  9 Units      unitless 
+# TableCol 10 ColHeader CurvInd
+# TableCol 10 FieldName Intrinsic Curvature Index
+# TableCol 10 Units     unitless
+# ColHeaders StructName NumVert SurfArea GrayVol ThickAvg ThickStd MeanCurv GausCurv FoldInd CurvInd
+G_cingulate-Isthmus                       214    137    469  2.698 0.751     0.104     0.023    2.730   0.183
+G_cingulate-Main_part                    1063    816   3091  2.894 0.680     0.174     0.041   24.463   1.989
+G_cuneus                                 1546   1153   2733  1.985 0.562     0.172     0.048   25.744   3.634
+G_frontal_inf-Opercular_part             1082    785   3005  2.604 0.622     0.154     0.036   23.092   1.590
+G_frontal_inf-Orbital_part                306    228    831  2.825 0.555     0.208     0.051    8.126   0.896
+G_frontal_inf-Triangular_part             811    632   2773  3.204 0.533     0.160     0.038   15.245   1.323
+G_frontal_middle                         3087   2424   9073  2.685 0.788     0.181     0.050   77.627   7.088
+G_frontal_superior                       5660   4116  15709  2.941 0.729     0.150     0.036   92.539   8.432
+G_frontomarginal                          337    264    944  2.837 0.737     0.209     0.089   10.129   1.573
+G_insular_long                            295    238    808  2.752 0.700     0.172     0.054    5.175   0.803
+G_insular_short                           585    386   1643  3.000 0.984     0.124     0.043   10.238   1.212
+G_and_S_occipital_inferior               1169    877   3093  2.833 0.580     0.154     0.034   18.910   1.633
+G_occipital_middle                       1654   1295   4371  2.609 0.692     0.179     0.051   37.482   3.790
+G_occipital_superior                     1524   1111   2851  2.391 0.611     0.168     0.047   27.632   2.842
+G_occipit-temp_lat-Or_fusiform           1461   1090   3456  2.406 0.809     0.176     0.048   41.192   2.512
+G_occipit-temp_med-Lingual_part          2455   1853   5262  2.224 0.727     0.181     0.057   57.124   5.789
+G_occipit-temp_med-Parahippocampal_part  1130    808   3613  2.958 1.108     0.151     0.035   18.316   1.946
+G_orbital                                2140   1632   6357  2.864 0.788     0.173     0.054   49.253   5.212
+G_paracentral                            1162    807   1988  2.088 0.488     0.138     0.028   13.820   1.277
+G_parietal_inferior-Angular_part         2257   1726   6477  2.765 0.784     0.170     0.046   48.188   4.409
+G_parietal_inferior-Supramarginal_part   2329   1745   6563  2.847 0.653     0.165     0.045   46.718   5.298
+G_parietal_superior                      2087   1526   5079  2.595 0.559     0.151     0.035   36.326   3.251
+G_postcentral                            1726   1243   3537  2.233 0.659     0.131     0.031   22.047   1.934
+G_precentral                             1992   1445   5410  2.804 0.600     0.135     0.030   24.883   2.291
+G_precuneus                              1956   1458   5170  2.566 0.584     0.165     0.040   39.105   3.326
+G_rectus                                  741    560   2223  2.587 0.829     0.157     0.066   17.694   2.557
+G_subcallosal                             355    232    290  0.976 1.175     0.091     0.457   26.088  12.312
+G_subcentral                              614    442   1488  2.609 0.518     0.150     0.040    9.000   0.860
+G_temporal_inferior                      2012   1513   6919  3.027 1.077     0.158     0.044   43.566   4.008
+G_temporal_middle                        2328   1689   7179  2.807 0.808     0.144     0.043   49.197   3.801
+G_temp_sup-G_temp_transv_and_interm_S     323    217    681  2.632 0.358     0.157     0.030    5.140   0.423
+G_temp_sup-Lateral_aspect                1575   1105   4893  2.976 0.750     0.155     0.042   31.645   2.815
+G_temp_sup-Planum_polare                  535    376   1355  2.681 0.739     0.070     0.013    1.343   0.215
+G_temp_sup-Planum_tempolare               793    595   1776  2.306 0.623     0.114     0.032    8.089   0.923
+G_and_S_transverse_frontopolar            876    718   2182  2.243 0.638     0.192     0.054   22.724   2.181
+Lat_Fissure-ant_sgt-ramus_horizontal      324    230    541  2.189 0.689     0.086     0.010    1.140   0.132
+Lat_Fissure-ant_sgt-ramus_vertical        236    165    322  1.706 0.352     0.100     0.017    1.056   0.145
+Lat_Fissure-post_sgt                     1219    785   1755  2.626 0.496     0.103     0.018    6.787   0.944
+Medial_wall                              8516   5332   4948  0.880 1.240     0.095     0.041  225.188  12.439
+Pole_occipital                           2789   2095   5503  2.208 0.608     0.167     0.043   44.177   6.007
+Pole_temporal                            1264    990   4107  2.753 0.930     0.190     0.056   28.513   3.815
+S_calcarine                              1913   1275   2601  2.148 0.762     0.110     0.024   14.380   1.657
+S_central                                2504   1682   2758  1.768 0.459     0.104     0.020   14.602   2.054
+S_central_insula                           74     53    185  3.426 0.611     0.129     0.022    0.645   0.039
+S_cingulate-Main_part_and_Intracingulate 4382   3059   7732  2.444 0.591     0.110     0.021   33.650   3.812
+S_cingulate-Marginalis_part               937    624   1356  2.372 0.599     0.097     0.016    5.374   0.623
+S_circular_insula_anterior                486    343    990  2.948 0.819     0.104     0.020    2.246   0.415
+S_circular_insula_inferior               1076    773   1644  2.248 0.806     0.097     0.023    4.525   1.178
+S_circular_insula_superior               1143    771   1567  2.456 0.521     0.109     0.019    5.720   1.024
+S_collateral_transverse_ant               711    503   1429  2.755 1.312     0.117     0.020    5.683   0.590
+S_collateral_transverse_post              397    271    477  2.028 0.339     0.126     0.019    3.322   0.329
+S_frontal_inferior                       1971   1390   3155  2.204 0.538     0.120     0.025   19.550   1.940
+S_frontal_middle                         1238    899   1967  2.085 0.566     0.157     0.040   18.747   2.196
+S_frontal_superior                       2293   1611   3663  2.272 0.565     0.110     0.021   15.360   2.090
+S_frontomarginal                          396    272    474  1.653 0.435     0.120     0.023    2.384   0.407
+S_intermedius_primus-Jensen               419    282    585  2.248 0.347     0.109     0.019    2.515   0.310
+S_intraparietal-and_Parietal_transverse  2586   1727   3379  2.103 0.409     0.115     0.021   23.586   2.228
+S_occipital_anterior                      448    299    696  2.195 0.373     0.110     0.019    3.208   0.287
+S_occipital_middle_and_Lunatus           1181    787   1390  1.904 0.467     0.119     0.026    8.515   1.186
+S_occipital_superior_and_transversalis    733    498    930  2.002 0.379     0.119     0.020    5.699   0.653
+S_occipito-temporal_lateral               809    543    995  1.971 0.558     0.112     0.018    5.000   0.583
+S_occipito-temporal_medial_and_S_Lingual 1425   1040   2213  2.260 0.610     0.113     0.019   10.212   1.020
+S_orbital-H_shapped                       829    566   1430  2.273 0.638     0.123     0.022    7.233   0.713
+S_orbital_lateral                         501    334    698  1.760 0.671     0.142     0.074   26.810   1.768
+S_orbital_medial-Or_olfactory             381    283    665  2.105 0.896     0.110     0.013    2.575   0.167
+S_paracentral                             112     75    162  2.462 0.406     0.154     0.032    1.138   0.181
+S_parieto_occipital                      1706   1143   2450  2.379 0.482     0.119     0.023   13.835   1.832
+S_pericallosal                           1296    825   1571  2.197 0.751     0.118     0.019   18.810   0.850
+S_postcentral                            1572   1042   2050  2.147 0.484     0.102     0.018    9.873   1.124
+S_precentral-Inferior-part               2096   1419   3069  2.309 0.524     0.109     0.018   14.877   1.664
+S_precentral-Superior-part               1075    727   1649  2.577 0.326     0.108     0.017    6.292   0.794
+S_subcentral_ant                          195    130    298  2.222 0.379     0.101     0.012    1.063   0.111
+S_subcentral_post                         184    137    382  3.081 0.681     0.140     0.022    1.278   0.218
+S_suborbital                              265    176    316  1.741 0.347     0.067     0.009    0.591   0.094
+S_subparietal                             998    686   1787  2.427 0.468     0.136     0.030   12.187   1.178
+S_temporal_inferior                       977    648   1221  1.813 0.572     0.111     0.016    7.307   0.727
+S_temporal_superior                      4805   3345   7385  2.203 0.534     0.097     0.017   32.169   3.375
+S_temporal_transverse                     236    161    408  2.601 0.406     0.132     0.017    2.538   0.144
